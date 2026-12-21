@@ -38,7 +38,7 @@ intersect in at most one vertex.
 
 **Corollary 1.2.** Every sufficiently large linear hypergraph on $n$ vertices
 with all edges of size at least two has list chromatic index at most $n$.
-This is the [case $t=1$](Solution.lean#L42-L50).
+This is the [case](Solution.lean#L42-L50) $t=1$.
 
 ### Exact Lean statement
 
