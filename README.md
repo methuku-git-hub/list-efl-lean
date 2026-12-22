@@ -7,6 +7,8 @@ The main assertion is `ListEFL.BoundedCodegree`. The proof is
 `ListEFL.bounded_codegree`, and `ListEFL.list_efl` states the result
 with the hypotheses and conclusion written out in full.
 
+[Paper page and abstract](https://methuku-git-hub.github.io/papers/list-erdos-faber-lovasz/) · [PALOMAR-2026-12-19-000119 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000119&version=1)
+
 **Paper abstract**
 
 We prove that for all sufficiently large integers $n$ and all integers $t\ge 1$, every $n$-vertex multihypergraph with maximum degree at most $tn$ and maximum codegree at most $t$ has list chromatic index at most $tn$. In particular, taking $t=1$ answers a longstanding question of Faber for all sufficiently large $n$.
